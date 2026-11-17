@@ -32,13 +32,7 @@
 
 
   
-<details> <summary>ㅤㅤ⫏⫐ ㅤ ┣[""I""I""]═─ </summary> 
 
-   <p align="center"> 
-     
- <sub>[@piehiker](https://github.com/piehiker)ㅤ [@sea-sick](https://github.com/sea-sick) ㅤ [@catsinthecold](https://github.com/catsinthecold)ㅤ<br> 
-[@jujuberii](https://github.com/jujuberii)ㅤ [@stopb4n](https://github.com/stopb4n)ㅤ [@yvoisen](https://github.com/yvoisen)ㅤ   ㅤ<br> 
-[@sourweevil](https://github.com/sourweevil)  ㅤ[@antlerqueen](https://github.com/antlerqueen)ㅤ [@tirgery123](https://github.com/tirgery123)
 
 </details>
 ‎ 
